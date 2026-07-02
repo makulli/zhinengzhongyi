@@ -1,0 +1,9 @@
+{
+  "name": "德典智能中医",
+  "description": "一款智能中医助手，提供舌诊、手诊、中药推荐及健康咨询服务。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
